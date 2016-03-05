@@ -10,3 +10,6 @@
 1. Go to www.example.com/createadminuser.php  
 1. Uncomment out require_once('./session.php'); in createadminuser.php and createadminuser2.php  
 1. WISPBill is ready for use
+
+### Special Notes
+Each poller script (poller.php and routerpoller.php) will need to be set to as a chron job (Interval is not relevant to the scripts I run a 5 min interval) if you want stats 
