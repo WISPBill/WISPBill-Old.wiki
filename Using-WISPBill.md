@@ -2,6 +2,8 @@
 
 ####Click on Each Page to learn what it does and how to use it
  
+[Dashboard and Menus ](https://github.com/turtles2/WISPBill/wiki/Dashboard)
+
 ##### Lead Management
 * Map Lead's
 * View Lead's
