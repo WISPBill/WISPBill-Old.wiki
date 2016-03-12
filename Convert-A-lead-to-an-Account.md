@@ -1,0 +1,2 @@
+## This page allows you to give a lead an account. With this account they can access the customer portal and view invoices along with contact you to schedule an install. You may want to use this for non internet customers as they would be able to track invoices thru the portal.  
+![](http://i.imgur.com/lhDhrCZ.png)
