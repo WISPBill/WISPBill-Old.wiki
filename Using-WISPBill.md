@@ -9,6 +9,6 @@
 * [View Lead's](https://github.com/turtles2/WISPBill/wiki/View-Leads)
 * [Create a Lead](https://github.com/turtles2/WISPBill/wiki/Create-A-lead)
 * [Convert A lead to an Install](https://github.com/turtles2/WISPBill/wiki/Convert-A-lead-to-an-Install)
-* Convert A lead to an Account 
+* [Convert A lead to an Account](https://github.com/turtles2/WISPBill/wiki/Convert-A-lead-to-an-Account) 
 
  
