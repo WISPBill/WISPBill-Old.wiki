@@ -14,7 +14,7 @@
 ##### Customer Management
 * Edit Customer Submenu 
 * [Change Billing info](https://github.com/turtles2/WISPBill/wiki/Change-Billing-info)
-* Change Email
+* [Change Email](https://github.com/turtles2/WISPBill/wiki/Change-Email)
 * Change Phone Number
 * Change Service Plan 
 * End of Submenu 
