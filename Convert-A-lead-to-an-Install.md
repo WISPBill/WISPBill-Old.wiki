@@ -1,0 +1,2 @@
+## This page allows you to select a lead to convert to an install. It will then create a ticket which can be assigned and scheduled. As before you can sort and search by all the fields.
+![](http://i.imgur.com/wZnxE0n.png)
