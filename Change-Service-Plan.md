@@ -1,0 +1,2 @@
+## This page allows the changing of a customer's Service Plan.Telephone number, Email and last 4 are used to verify the users identity. The plans are listed by name. It will take the proper actions based on the customers billing mode.
+![](http://i.imgur.com/traCdIM.png)
