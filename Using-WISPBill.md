@@ -5,7 +5,7 @@
 [Dashboard and Menus ](https://github.com/turtles2/WISPBill/wiki/Dashboard)
 
 ##### Lead Management
-* Map Lead's
+* [Map Lead's](https://github.com/turtles2/WISPBill/wiki/Map-Lead's)
 * View Lead's
 * Create a Lead
 * Convert A lead to an Install 
