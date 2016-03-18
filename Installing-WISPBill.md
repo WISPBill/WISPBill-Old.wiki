@@ -2,6 +2,7 @@
 *  PHP extensions mcrypt and SSH2  
 *  A Web Server with SSL enabled  
 * MYSQL Database with schema (Found on Github)  
+* Ubuntu 14.04 LTS (You can try other distributions but Windows is not supported)
 
 ### Install Steps
 1. Copy samplebillconfig.php and name it billconfig.php  
