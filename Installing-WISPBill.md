@@ -1,8 +1,9 @@
 ### To Install WISPBill you need the following prerequisites  
-*  PHP extensions mcrypt and SSH2  
+*  PHP extensions mcrypt, exec and SSH2
 *  A Web Server with SSL enabled  
 * MYSQL Database with schema (Found on Github)  
 * Ubuntu 14.04 LTS (You can try other distributions but Windows is not supported)
+* [NMAP ](https://nmap.org/)
 
 ### Install Steps
 1. Copy samplebillconfig.php and name it billconfig.php  
@@ -19,4 +20,4 @@
 1. WISPBill is ready for use
 
 ### Special Notes
-Each poller script (poller.php and routerpoller.php) will need to be set to run as a chron job (Interval is not relevant to the scripts I run a 5 min interval) if you want stats 
+Each chron.php (Will start both Router and CPE pollers along with networkmonitor.php) will need to be set to run as a chron job (Interval is not relevant to the script I run a 5 min interval) if you want stats 
