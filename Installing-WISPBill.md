@@ -20,4 +20,4 @@
 1. WISPBill is ready for use
 
 ### Special Notes
-Each chron.php (Will start both Router and CPE pollers along with networkmonitor.php) will need to be set to run as a chron job (Interval is not relevant to the script I run a 5 min interval) if you want stats 
+chron.php (Will start both Router and CPE pollers along with networkmonitor.php) will need to be set to run as a chron job (Interval is not relevant to the script I run a 5 min interval) if you want stats 
