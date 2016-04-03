@@ -3,7 +3,7 @@ Welcome to the WISPBill wiki!
 
 [Steps to Install WISPBill](https://github.com/turtles2/WISPBill/wiki/Installing-WISPBill)
 
-[Using WISPBill](https://github.com/turtles2/WISPBill/wiki/Using-WISPBill)
+[Using WISPBill](https://github.com/turtles2/WISPBill/wiki/Using-WISPBill) Some of these are out of date
 
 [Glossary](https://github.com/turtles2/WISPBill/wiki/Glossary)
 
