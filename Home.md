@@ -1,5 +1,6 @@
 Welcome to the WISPBill wiki!
 
+This Project has been closed please go to [The new project](https://github.com/WISPBill/WISPBill-Web-App)
 
 [Steps to Install WISPBill](https://github.com/turtles2/WISPBill/wiki/Installing-WISPBill)
 
